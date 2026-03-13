@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+data/
+outputs/
+artifacts/
+wandb/
+.ipynb_checkpoints/
+.kaggle/
+.DS_Store
